@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFSP Connect - Cadastro</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="https://gru.ifsp.edu.br/" target="_blank">
+                <img src="../imagens/logo.png" alt="Logo do IFSP Connect" width="150">
+            </a>
+            <div class="logo-texto">
+                <h1>IFSP CONNECT</h1>
+                <p>Informação e conexão para a comunidade acadêmica.</p>
+            </div>
+        </div>
+        <nav aria-label="Menu principal" class="menu">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="professores.html">Professores</a></li>
+                <li><a href="projeto.html">Projeto Integrador</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="multimidia.html">Multimídia</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-interna">
+    <section class="conteudo-pagina">
+    <h2 class="titulos">Cadastro de Usuário</h2>
+    <form method="post">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+
+            <p>
+                <label>Nome completo:</label><br>
+                <input type="text" name="nome" autocomplete="name" required>
+            </p>
+
+            <p>
+                <label>E-mail institucional:</label><br>
+                <input type="email" name="email" autocomplete="email" required>
+            </p>
+
+            <p>
+                <label>Senha:</label><br>
+                <input type="password" name="senha" autocomplete="new-password" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações acadêmicas</legend>
+
+            <p>
+                <label>Curso:</label><br>
+                <select name="curso" required>
+                    <option value="">Selecione seu curso</option>
+                    <option value="engenharia-de-computacao">Engenharia de Computação</option>
+                    <option value="engenharia-de-controle-e-automacao">Engenharia de Controle e Automação</option>
+                    <option value="analise-e-desenvolvimento-de-sistemas">Tecnologia em Análise e Desenvolvimento de Sistemas</option>
+                    <option value="automacao-industrial">Tecnologia em Automação Industrial</option>
+                    <option value="licenciatura-em-matematica">Licenciatura em Matemática</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </p>
+
+            <p>
+                <label>Semestre:</label><br>
+                <select name="semestre" required>
+                    <option value="">Selecione seu semestre</option>
+                    <option value="1">1º semestre</option>
+                    <option value="2">2º semestre</option>
+                    <option value="3">3º semestre</option>
+                    <option value="4">4º semestre</option>
+                    <option value="5">5º semestre</option>
+                    <option value="6">6º semestre</option>
+                    <option value="7">7º semestre</option>
+                    <option value="8">8º semestre</option>
+                    <option value="9">9º semestre</option>
+                    <option value="10">10º semestre</option>
+                </select>
+            </p>
+
+            <p>Turno:</p>
+            <input type="radio" name="turno" value="manha" required>
+            <label>Manhã</label><br>
+            <input type="radio" name="turno" value="tarde">
+            <label>Tarde</label><br>
+            <input type="radio" name="turno" value="noite">
+            <label>Noite</label><br>
+            <input type="radio" name="turno" value="integral">
+            <label>Integral</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Interesses</legend>
+
+            <input type="checkbox" name="interesses" value="tecnologia">
+            <label>Tecnologia</label><br>
+            <input type="checkbox" name="interesses" value="pesquisa">
+            <label>Pesquisa</label><br>
+            <input type="checkbox" name="interesses" value="robotica">
+            <label>Robótica</label><br>
+            <input type="checkbox" name="interesses" value="cultura">
+            <label>Cultura</label>
+        </fieldset>
+
+        <p>
+            <button type="submit">Cadastrar</button>
+            <button type="reset">Limpar</button>
+        </p>
+    </form>
+        </section>
+        </main>
+        <footer>
+            <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
+            <p>Desenvolvido por Matheus Souza Galvão.</p>
+        </footer>
+</body>
+</html>

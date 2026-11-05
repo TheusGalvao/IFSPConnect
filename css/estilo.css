@@ -1,0 +1,523 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap');
+
+/* Observei que, pela variedade de cores, seria mais prático usar variáveis */
+:root {
+    --branco-verde: #DAF1DE;
+    --verde-claro: #8EB69B;
+    --verde-easy: #235347;
+    --verde-medium: #163B32;
+    --verde-hard: #0B2B26;
+    --verde-dark: #051F20;
+    --black: #000000;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Estilização do header e menu de navegação */
+header {
+    background-color: var(--verde-medium);
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    font-family: 'Montserrat', sans-serif;
+    margin: 20px auto;
+    max-width: 1400px;
+    padding: 14px 24px;
+    position: sticky;
+    top: 20px;
+    z-index: 10;
+}
+
+header h1 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.logo {
+    color: var(--branco-verde);
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    margin: 0;
+    border-radius: 10px;
+    color: var(--branco-verde);
+    gap: 20px;
+}
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-texto h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.logo-texto p {
+    font-size: 15px;
+    margin: 4px 0 0;
+}
+
+.menu {
+    color: var(--branco-verde);
+    display: flex;
+    align-self: center;
+    align-items: center;
+    justify-content: right;
+    margin: 0;
+    flex: 1;
+}
+
+.menu ul {
+    justify-content: flex-end;
+}
+
+/* Estilizando o footer */
+footer {
+    background-color: var(--verde-medium);
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--black);
+    color: var(--branco-verde);
+    font-family: 'Montserrat', sans-serif;
+    margin: 20px auto;
+    max-width: 1400px;
+    padding: 14px 24px;
+}
+
+/* Organizado as nav abaixo */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav a {
+    color: var(--branco-verde);
+    display: block;
+        font-weight: 600;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 8px 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--verde-dark);
+    text-decoration: none;
+    border: 2px solid var(--verde-claro);
+    border-radius: 6px;
+    background-color: var(--branco-verde);
+}
+/* Estilização do corpo da página */
+body {
+    background-color: var(--branco-verde);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Estilização de títulos e parágrafos */
+p {
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    line-height: 1.2;
+}
+
+.titulos {
+    margin-bottom: 10px;
+}
+
+.titulos::before {
+    content: "◆";
+    color: var(--verde-claro);
+    font-size: 0.6em;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Estilização dos cartões de notícias */
+main,
+.noticias {
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.noticias {
+    background-color: var(--verde-claro);
+    border: 2px solid var(--verde-easy);
+    border-radius: 12px;
+    color: var(--verde-dark);
+    margin-bottom: 20px;
+    padding: 24px;
+}
+
+.noticias .titulos {
+    margin-top: 0;
+}
+
+.noticias-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cartao-noticia {
+    background-color: var(--branco-verde);
+    border: 1px solid var(--verde-easy);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(5 31 32 / 15%);
+    display: flex;
+    flex: 1 1 calc(33.333% - 14px);
+    flex-direction: column;
+    height: 240px;
+    margin: 0;
+    padding: 22px;
+    text-align: left;
+    min-width: 240px;
+    box-sizing: border-box;
+}
+
+.cartao-noticia h3 {
+    color: var(--verde-dark);
+    margin: 10px 0;
+}
+
+.cartao-noticia p {
+    margin: 0 0 16px;
+}
+
+.cartao-noticia a {
+    color: var(--verde-easy);
+    font-weight: 700;
+    margin-top: auto;
+}
+
+.categoria {
+    color: var(--verde-easy);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* Estilização dos cartões de cursos e eventos */
+.cursos-eventos {
+    background-color: var(--verde-claro);
+    border: 2px solid var(--verde-easy);
+    border-radius: 12px;
+    color: var(--verde-dark);
+    margin: 20px auto;
+    max-width: 1400px;
+    padding: 24px;
+}
+
+.cursos-eventos .titulos {
+    margin-top: 0;
+}
+
+.cursos-eventos-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.cartao-programa {
+    background-color: var(--branco-verde);
+    border: 1px solid var(--verde-easy);
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: var(--verde-dark);
+    display: flex;
+    flex-direction: column;
+    height: 250px;
+    margin: 0;
+    padding: 22px;
+    width: 100%;
+}
+
+.cartao-programa h3 {
+    margin: 10px 0;
+}
+
+.cartao-programa p {
+    margin: 0 0 16px;
+}
+
+.cartao-programa a {
+    color: var(--verde-easy);
+    font-weight: 700;
+    margin-top: auto;
+}
+
+/* Classe de seções abaixo */
+.info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--verde-easy);
+    color: var(--branco-verde);
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--black);
+    margin: 20px 0;
+    padding: 28px;
+    border: 2px solid var(--verde-medium);
+}
+
+.info-div {
+    flex: 1;
+}
+
+.info > img {
+    flex-shrink: 0;
+}
+
+/* Estilização da seção de cursos */
+.cursos {
+    background-color: var(--verde-easy);
+    color: var(--branco-verde);
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--black);
+    margin: 20px 0;
+    padding: 28px;
+    border: 2px solid var(--verde-medium);
+}
+
+.imagens-curso {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.imagem-curso {
+    border-radius: 10px;
+    height: 240px;
+    margin: 20px 0;
+    object-fit: cover;
+    width: min(100%, 400px);
+}
+
+.pagina-interna {
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.conteudo-pagina {
+    background-color: var(--verde-easy);
+    border: 2px solid var(--verde-medium);
+    border-radius: 12px;
+    box-shadow: 0 0 10px var(--black);
+    color: var(--branco-verde);
+    margin: 20px 0;
+    padding: 28px;
+}
+
+.conteudo-pagina h2 {
+    margin-top: 0;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid var(--verde-claro);
+    padding: 12px;
+    text-align: left;
+}
+
+.tabela th {
+    background-color: var(--verde-medium);
+}
+
+.tabela caption {
+    color: var(--branco-verde);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+form {
+    max-width: 760px;
+}
+
+fieldset {
+    border: 1px solid var(--verde-claro);
+    border-radius: 8px;
+    margin: 0 0 20px;
+    padding: 20px;
+}
+
+legend {
+    color: var(--branco-verde);
+    font-weight: 700;
+    padding: 0 8px;
+}
+
+input,
+select,
+button {
+    border: 1px solid var(--verde-claro);
+    border-radius: 5px;
+    font: inherit;
+    padding: 8px 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    margin-top: 6px;
+    max-width: 100%;
+    width: 100%;
+}
+
+button {
+    background-color: var(--verde-claro);
+    color: var(--verde-dark);
+    cursor: pointer;
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+button:hover {
+    background-color: var(--branco-verde);
+}
+
+.conteudo-pagina iframe,
+.conteudo-pagina img {
+    max-width: 100%;
+}
+
+.conteudo-pagina iframe {
+    height: 315px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--verde-claro);
+    margin: 24px auto;
+    max-width: 1400px;
+}
+
+/* Estilização dos formulários */
+form input:focus,
+form select:focus,
+form button:focus {
+    outline: 3px solid var(--verde-claro);
+    outline-offset: 2px;
+}
+
+input[type="password"] {
+    border: 2px solid var(--verde-medium);
+    border-radius: 4px;
+    padding: 6px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: var(--branco-verde);
+    background-color: var(--verde-dark);
+    outline-color: var(--branco-verde);
+}
+
+footer {
+    margin: 30px auto 20px;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.voltar-topo {
+    background-color: var(--verde-medium);
+    border: 2px solid var(--verde-claro);
+    border-radius: 50px;
+    bottom: 24px;
+    box-shadow: 0 4px 10px rgb(5 31 32 / 25%);
+    color: var(--branco-verde);
+    font-weight: 700;
+    padding: 12px 16px;
+    position: fixed;
+    right: 24px;
+    text-decoration: none;
+    z-index: 20;
+}
+
+.voltar-topo h1 {
+    display: none;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.voltar-topo:hover {
+    background-color: var(--branco-verde);
+    color: var(--verde-dark);
+}
+
+.voltar-topo:hover img {
+    display: none;
+}
+
+.voltar-topo:hover h1 {
+    display: block;
+}
+
+@media (max-width: 1100px) {
+    .cursos-eventos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 0 10px;
+    }
+
+    header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .menu,
+    nav ul {
+        justify-content: center;
+    }
+
+    .cursos-eventos-grid,
+    .noticias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao-noticia,
+    .cartao-programa {
+        height: auto;
+        min-height: 240px;
+    }
+
+    .cartao-noticia {
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .tabela {
+        display: block;
+        overflow-x: auto;
+    }
+}
