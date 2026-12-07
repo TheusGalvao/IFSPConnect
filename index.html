@@ -10,18 +10,19 @@
 </head>
 
 <body id="topo">
+    <!-- CABEÇALHO ABAIXO -->
     <header>
         <div class="logo">
-            <a href="https://gru.ifsp.edu.br/" target="_blank">
-                <img src="imagens/logo.png" alt="Logo do IFSP Connect" width="150">
+            <a href="https://gru.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">
+                <img src="imagens/logo.png" alt="Logo do IFSP Connect">
             </a>
             <div class="logo-texto">
                 <h1 id="titulos">IFSP CONNECT</h1>
                 <p>Informação e conexão para a comunidade acadêmica.</p>
             </div>
         </div>
-    <nav aria-label="Menu principal" class="menu">
-        <div>
+        <!-- MENU PRINCIPAL ABAIXO -->
+        <nav aria-label="Menu principal" class="menu">
             <ul>
                 <li><strong><a href="index.html">Home</a></strong></li>
                 <li><strong><a href="paginas/cursos.html">Cursos</a></strong></li>
@@ -29,14 +30,15 @@
                 <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
                 <li><strong><a href="paginas/contato.html">Contato</a></strong></li>
             </ul>
-        </div>
-    </nav>
+        </nav>
     </header>
 
+    <!-- BANNER HERO ABAIXO -->
     <section class="hero-section" aria-label="Boas-vindas ao IFSP Connect">
         <img src="imagens/hero.png" alt="Banner de boas-vindas ao IFSP Connect, com estudantes trabalhando juntos em um notebook.">
     </section>
 
+    <!-- ÚLTIMAS NOTÍCIAS ABAIXO -->
     <section class="noticias" aria-labelledby="titulo-noticias">
         <h2 id="titulo-noticias" class="titulos">Últimas notícias</h2>
         <div class="noticias-grid">
@@ -61,53 +63,58 @@
         </div>
     </section>
 
+    <!-- CONTEÚDO PRINCIPAL ABAIXO -->
     <main>
+        <!-- SOBRE O PROJETO ABAIXO -->
         <section class="info">
             <div class="info-div">
                 <h2 class="titulos">Sobre o IFSP Connect</h2>
-                <p> O IFSP Connect é um projeto desenvolvido ao longo da disciplina de Desenvolvimento Front-End.
-                    <br> Durante as próximas missões, novos conteúdos e recursos serão adicionados ao projeto. 
-                    <br> Ao final da jornada, o IFSP Connect será uma aplicação web completa, organizada e interativa.
+                <p>
+                    O IFSP Connect é um projeto desenvolvido ao longo da disciplina de Desenvolvimento Front-End.<br>
+                    Durante as próximas missões, novos conteúdos e recursos serão adicionados ao projeto.<br>
+                    Ao final da jornada, o IFSP Connect será uma aplicação web completa, organizada e interativa.
                 </p>
             </div>
-            <img src="imagens/campus.jpg" alt="Campus do IFSP" width="400">
+            <img src="imagens/campus.jpg" alt="Campus do IFSP">
         </section>
 
+        <!-- CURSOS E EVENTOS ABAIXO -->
         <section class="cursos-eventos">
-        <h2 class="titulos">Cursos e eventos</h2>
-        <div class="cursos-eventos-grid">
-            <article class="cartao-programa curso">
-                <span class="categoria">Cursos</span>
-                <h3>Engenharia de Computação</h3>
-                <p>Conheça a formação que integra computação, eletrônica, software e hardware.</p>
-                <a href="paginas/cursos.html">Ver cursos</a>
-            </article>
-            <article class="cartao-programa curso">
-                <span class="categoria">Cursos</span>
-                <h3>Análise e Desenvolvimento de Sistemas</h3>
-                <p>Confira as opções de formação disponíveis no IFSP.</p>
-                <a href="paginas/cursos.html">Conhecer cursos</a>
-            </article>
-            <article class="cartao-programa evento">
-                <span class="categoria">Eventos</span>
-                <h3>Agenda acadêmica</h3>
-                <p>Acompanhe palestras, atividades e encontros da comunidade acadêmica.</p>
-                <a href="paginas/eventos.html">Ver eventos</a>
-            </article>
-            <article class="cartao-programa evento">
-                <span class="categoria">Eventos</span>
-                <h3>Participe do IFSP</h3>
-                <p>Encontre oportunidades para aprender, compartilhar e fazer conexões.</p>
-                <a href="paginas/eventos.html">Participar</a>
-            </article>
-        </div>
-    </section>
+            <h2 class="titulos">Cursos e eventos</h2>
+            <div class="cursos-eventos-grid">
+                <article class="cartao-programa curso">
+                    <span class="categoria">Cursos</span>
+                    <h3>Engenharia de Computação</h3>
+                    <p>Conheça a formação que integra computação, eletrônica, software e hardware.</p>
+                    <a href="paginas/cursos.html">Ver cursos</a>
+                </article>
+                <article class="cartao-programa curso">
+                    <span class="categoria">Cursos</span>
+                    <h3>Análise e Desenvolvimento de Sistemas</h3>
+                    <p>Confira as opções de formação disponíveis no IFSP.</p>
+                    <a href="paginas/cursos.html">Conhecer cursos</a>
+                </article>
+                <article class="cartao-programa evento">
+                    <span class="categoria">Eventos</span>
+                    <h3>Agenda acadêmica</h3>
+                    <p>Acompanhe palestras, atividades e encontros da comunidade acadêmica.</p>
+                    <a href="paginas/eventos.html">Ver eventos</a>
+                </article>
+                <article class="cartao-programa evento">
+                    <span class="categoria">Eventos</span>
+                    <h3>Participe do IFSP</h3>
+                    <p>Encontre oportunidades para aprender, compartilhar e fazer conexões.</p>
+                    <a href="paginas/eventos.html">Participar</a>
+                </article>
+            </div>
+        </section>
 
+        <!-- ENGENHARIA DE COMPUTAÇÃO ABAIXO -->
         <section class="cursos">
             <article class="cartao">
                 <div>
                     <h2 class="titulos">Sobre o Curso de Engenharia de Computação</h2>
-                    <p> O Bacharel em Engenharia de Computação é um profissional apto a produzir e aplicar conhecimentos científicos e tecnológicos para o desenvolvimento de sistemas computacionais que unem equipamentos eletrônicos e software. Possui uma sólida base em computação, desenvolvimento de software e hardware, matemática e eletrônica, visando: </p>
+                    <p>O Bacharel em Engenharia de Computação é um profissional apto a produzir e aplicar conhecimentos científicos e tecnológicos para o desenvolvimento de sistemas computacionais que unem equipamentos eletrônicos e software. Possui uma sólida base em computação, desenvolvimento de software e hardware, matemática e eletrônica, visando:</p>
                     <ul>
                         <li>Analisar e avaliar arquiteturas e plataformas computacionais, assim como desenvolver e otimizar software para elas;</li>
                         <li>Desenvolver e integrar sistemas robóticos e outros sistemas embarcados autônomos;</li>
@@ -116,9 +123,9 @@
                         <li>Implementar e gerenciar a segurança de sistemas de computação;</li>
                         <li>Coordenar e integrar profissionais e equipes de diferentes áreas, atendendo às novas relações de trabalho proporcionadas pela era da informação.</li>
                     </ul>
-                    <p> Por fim, o Bacharel em Engenharia de Computação pode requerer seu registro profissional nos Conselhos Regionais de Engenharia e Agronomia (CREA). </p>
+                    <p>Por fim, o Bacharel em Engenharia de Computação pode requerer seu registro profissional nos Conselhos Regionais de Engenharia e Agronomia (CREA).</p>
                     <p><strong>Coordenadora do curso:</strong> Profª. Dra. Alexandra Aparecida de Souza</p>
-                    <p> Para mais informações ou esclarecimento de dúvidas, entre em contato com a coordenação do curso: <a href="mailto:coord.eco@ifsp.edu.br">coord.eco@ifsp.edu.br</a>.</p>
+                    <p>Para mais informações ou esclarecimento de dúvidas, entre em contato com a coordenação do curso: <a href="mailto:coord.eco@ifsp.edu.br">coord.eco@ifsp.edu.br</a>.</p>
                 </div>
                 <div class="imagens-curso">
                     <img class="imagem-curso" src="imagens/sala.jpg" alt="Sala de aula do IFSP">
@@ -128,6 +135,7 @@
         </section>
     </main>
 
+    <!-- RODAPÉ ABAIXO -->
     <footer class="site-footer">
         <div class="rodape-conteudo">
             <div class="rodape-marca">
@@ -153,6 +161,8 @@
             <p>Desenvolvido por Matheus Souza Galvão · Engenharia de Computação</p>
         </div>
     </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO ABAIXO -->
     <a class="voltar-topo" href="#topo" aria-label="Voltar para o topo">
         <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 19V5"></path>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,217 +8,393 @@
     <link rel="icon" type="image/png" href="../imagens/favicon.png">
     <link rel="stylesheet" href="../css/estilo.css">
 </head>
+
 <body id="topo">
+    <!-- CABEÇALHO ABAIXO -->
     <header>
         <div class="logo">
-            <a href="https://gru.ifsp.edu.br/" target="_blank"><img src="../imagens/logo.png" alt="Logo do IFSP Connect" width="150"></a>
-            <div class="logo-texto"><h1 id="titulos">IFSP CONNECT</h1><p>Informação e conexão para a comunidade acadêmica.</p></div>
-        </div>
-        <nav aria-label="Menu principal" class="menu">
-            <div>
-                <ul>
-                    <li><strong><a href="../index.html">Home</a></strong></li>
-                    <li><strong><a href="cursos.html">Cursos</a></strong></li>
-                    <li><strong><a href="eventos.html">Eventos</a></strong></li>
-                    <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
-                    <li><strong><a href="contato.html">Contato</a></strong></li>
-                </ul>
+            <a href="https://gru.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">
+                <img src="../imagens/logo.png" alt="Logo do IFSP Connect">
+            </a>
+            <div class="logo-texto">
+                <h1 id="titulos">IFSP CONNECT</h1>
+                <p>Informação e conexão para a comunidade acadêmica.</p>
             </div>
+        </div>
+        <!-- MENU PRINCIPAL ABAIXO -->
+        <nav aria-label="Menu principal" class="menu">
+            <ul>
+                <li><strong><a href="../index.html">Home</a></strong></li>
+                <li><strong><a href="cursos.html">Cursos</a></strong></li>
+                <li><strong><a href="eventos.html">Eventos</a></strong></li>
+                <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
+                <li><strong><a href="contato.html">Contato</a></strong></li>
+            </ul>
         </nav>
     </header>
+
+    <!-- PROFESSORES POR CURSO ABAIXO -->
     <main class="pagina-interna">
         <section class="conteudo-pagina">
             <h2 class="titulos">Matérias e professores por curso</h2>
             <p>As informações de cada curso serão preenchidas em breve.</p>
             <p>Quando a fonte não associa um professor a uma matéria, o vínculo aparece como não especificado. Coordenações e corpos docentes gerais estão identificados separadamente.</p>
 
+            <!-- TÉCNICO EM AUTOMAÇÃO INDUSTRIAL ABAIXO -->
             <section class="professores-curso" id="tecnico-automacao-industrial">
                 <h3 class="titulos">Técnico em Automação Industrial</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Caio Cesar Jacob Silva</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody><tr><td>Matéria não especificada na fonte</td><td>Não especificado</td></tr></tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matéria não especificada na fonte</td>
+                                <td>Não especificado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS ABAIXO -->
             <section class="professores-curso" id="tecnico-desenvolvimento-sistemas">
                 <h3 class="titulos">Técnico em Desenvolvimento de Sistemas</h3>
                 <p><strong>Coordenação:</strong> Prof. Dr. Cleber Silva de Oliveira</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Fundamentos da EaD e Introdução à Informática (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Lógica de Programação (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Infraestrutura 1 (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Banco de Dados (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Desenvolvimento Front-End (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Projeto Integrador I (1º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Programação Orientada a Objetos (2º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Infraestrutura 2 (2º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Relações Sociais e Ética em TI (2º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Empreendedorismo (2º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Laboratório de Desenvolvimento de Sistemas (2º Módulo)</td><td>Não especificado</td></tr>
-                        <tr><td>Projeto Integrador II (2º Módulo)</td><td>Não especificado</td></tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Fundamentos da EaD e Introdução à Informática (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Lógica de Programação (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Infraestrutura 1 (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Banco de Dados (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Desenvolvimento Front-End (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Projeto Integrador I (1º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Programação Orientada a Objetos (2º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Infraestrutura 2 (2º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Relações Sociais e Ética em TI (2º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Empreendedorismo (2º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Laboratório de Desenvolvimento de Sistemas (2º Módulo)</td><td>Não especificado</td></tr>
+                            <tr><td>Projeto Integrador II (2º Módulo)</td><td>Não especificado</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TÉCNICO EM SISTEMAS DE ENERGIA RENOVÁVEL ABAIXO -->
             <section class="professores-curso" id="tecnico-sistemas-energia-renovavel">
                 <h3 class="titulos">Técnico em Sistemas de Energia Renovável</h3>
                 <p><strong>Coordenação:</strong> Prof. Dr. Carlos Otavio Schocair Mendes</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody><tr><td>Matéria não especificada na fonte</td><td>Não especificado</td></tr></tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matéria não especificada na fonte</td>
+                                <td>Não especificado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- ENGENHARIA ABAIXO -->
             <section class="professores-curso" id="engenharia">
                 <h3 class="titulos">Engenharia</h3>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody><tr><td>Informações não fornecidas no texto</td><td>Informações não fornecidas no texto</td></tr></tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Informações não fornecidas no texto</td>
+                                <td>Informações não fornecidas no texto</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TÉCNICO EM MECATRÔNICA INTEGRADO ABAIXO -->
             <section class="professores-curso" id="tecnico-mecatronica">
                 <h3 class="titulos">Técnico em Mecatrônica Integrado ao Ensino Médio</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Leonardo Silvestre Neman</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody><tr><td>18 disciplinas nas áreas de mecânica, eletrônica, programação de computadores e robótica (não especificadas individualmente)</td><td>Não especificado individualmente</td></tr></tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>18 disciplinas nas áreas de mecânica, eletrônica, programação de computadores e robótica (não especificadas individualmente)</td>
+                                <td>Não especificado individualmente</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TÉCNICO EM INFORMÁTICA INTEGRADO ABAIXO -->
             <section class="professores-curso" id="tecnico-informatica">
                 <h3 class="titulos">Técnico em Informática Integrado ao Ensino Médio</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Rafael Magno Alves</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody><tr><td>Disciplinas distribuídas entre Núcleo Estruturante Comum, Articulador, Tecnológico, Projeto Integrador e optativas (não especificadas individualmente)</td><td>Não especificado individualmente</td></tr></tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Disciplinas distribuídas entre Núcleo Estruturante Comum, Articulador, Tecnológico, Projeto Integrador e optativas (não especificadas individualmente)</td>
+                                <td>Não especificado individualmente</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- LICENCIATURA EM MATEMÁTICA ABAIXO -->
             <section class="professores-curso" id="licenciatura-matematica">
                 <h3 class="titulos">Licenciatura em Matemática</h3>
                 <p><strong>Coordenação:</strong> Profa. Dra. Ana Paula Ximenes Flores</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Matérias não especificadas na fonte</td><td>Não vinculado às disciplinas</td></tr>
-                        <tr>
-                            <td>Corpo docente geral</td>
-                            <td><details class="lista-docentes"><summary>Ver corpo docente</summary><p>Alexandre de Paula Franco, Aline Ribeiro Sabino, Ana Paula Ximenes Flores, Antonio Luis Mometti, Armando Handaya, Elizabete Rubliauskas Giachetti, Glauco Aparecido de Campos, Gema Galgani Rodrigues Bezerra, Hamilton Piva Dominguez, João Victor Caetano Alves, Leonardo Silvestre Neman, Maly Magalhães Freitas, Marcelo Squinca da Silva, Maura Araújo Dias, Rafael Magno Alves, Rita de Cassia Moreno Barbosa, Roberto Seidi Imafuku, Rodrigo Aparecido de Godoi, Rogerio Marques Ribeiro, Rogério Osvaldo Chaparin, Sheila Ferreira Gonçalo e William Vieira.</p></details></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matérias não especificadas na fonte</td>
+                                <td>Não vinculado às disciplinas</td>
+                            </tr>
+                            <tr>
+                                <td>Corpo docente geral</td>
+                                <td>
+                                    <details class="lista-docentes">
+                                        <summary>Ver corpo docente</summary>
+                                        <p>Alexandre de Paula Franco, Aline Ribeiro Sabino, Ana Paula Ximenes Flores, Antonio Luis Mometti, Armando Handaya, Elizabete Rubliauskas Giachetti, Glauco Aparecido de Campos, Gema Galgani Rodrigues Bezerra, Hamilton Piva Dominguez, João Victor Caetano Alves, Leonardo Silvestre Neman, Maly Magalhães Freitas, Marcelo Squinca da Silva, Maura Araújo Dias, Rafael Magno Alves, Rita de Cassia Moreno Barbosa, Roberto Seidi Imafuku, Rodrigo Aparecido de Godoi, Rogerio Marques Ribeiro, Rogério Osvaldo Chaparin, Sheila Ferreira Gonçalo e William Vieira.</p>
+                                    </details>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TECNOLOGIA EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS ABAIXO -->
             <section class="professores-curso" id="tecnologia-analise-desenvolvimento-sistemas">
                 <h3 class="titulos">Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Joel Dias Saade</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Gerenciamento de Projetos de Extensão 1</td><td>Não especificado</td></tr>
-                        <tr><td>Gerenciamento de Projetos de Extensão 2</td><td>Não especificado</td></tr>
-                        <tr><td>Demais matérias não listadas diretamente na fonte</td><td>Não especificado</td></tr>
-                        <tr>
-                            <td>Corpo docente geral</td>
-                            <td><details class="lista-docentes"><summary>Ver corpo docente</summary><p>Alexandra Aparecida de Souza, Antonio Angelo de Souza Tartaglia, Claudia Fonseca Roses, Cléber Silva de Oliveira, Cristiano Alves Pessoa, Cristiane Santana Silva, Elizabete Rubliauskas Giachetti, Giovani Fonseca Ravagnani Disperati, Hamilton Piva Dominguez, Joel Saade, Juliana Bilecki Campos da Cunha, Lidia Bravo De Souza, Marcelo Squinca da Silva, Marcia Pereira, Marta Cardoso Pina, Osias Baptista de Souza Filho, Reginaldo do Prado, Reginaldo Tadeu Soeiro de Faria, Renato Bueno Domingos de Oliveira, Robson Ferreira Lopes, Rodrigo Campos Bortoletto, Rogerio Homem Da Costa e Thiago Schumacher Barcelos.</p></details></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Gerenciamento de Projetos de Extensão 1</td><td>Não especificado</td></tr>
+                            <tr><td>Gerenciamento de Projetos de Extensão 2</td><td>Não especificado</td></tr>
+                            <tr><td>Demais matérias não listadas diretamente na fonte</td><td>Não especificado</td></tr>
+                            <tr>
+                                <td>Corpo docente geral</td>
+                                <td>
+                                    <details class="lista-docentes">
+                                        <summary>Ver corpo docente</summary>
+                                        <p>Alexandra Aparecida de Souza, Antonio Angelo de Souza Tartaglia, Claudia Fonseca Roses, Cléber Silva de Oliveira, Cristiano Alves Pessoa, Cristiane Santana Silva, Elizabete Rubliauskas Giachetti, Giovani Fonseca Ravagnani Disperati, Hamilton Piva Dominguez, Joel Saade, Juliana Bilecki Campos da Cunha, Lidia Bravo De Souza, Marcelo Squinca da Silva, Marcia Pereira, Marta Cardoso Pina, Osias Baptista de Souza Filho, Reginaldo do Prado, Reginaldo Tadeu Soeiro de Faria, Renato Bueno Domingos de Oliveira, Robson Ferreira Lopes, Rodrigo Campos Bortoletto, Rogerio Homem Da Costa e Thiago Schumacher Barcelos.</p>
+                                    </details>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- TECNOLOGIA EM AUTOMAÇÃO INDUSTRIAL ABAIXO -->
             <section class="professores-curso" id="tecnologia-automacao-industrial">
                 <h3 class="titulos">Tecnologia em Automação Industrial (em processo de extinção)</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Valdemir Alves Júnior</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Matérias não especificadas na fonte</td><td>Não vinculado às disciplinas</td></tr>
-                        <tr>
-                            <td>Corpo docente geral</td>
-                            <td><details class="lista-docentes"><summary>Ver corpo docente</summary><p>Alexandre dos Santos Ribeiro, Antonio Angelo de Souza Tartaglia, Caio Cesar Jacob, Claudemir Claudino Alves, Delfim Pinto Carneiro Junior, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachett, Fábio Antunes, Gema Galgani Rodrigues Bezerra, Gisele Aparecida Alves Sanchez, Hamilton Piva Dominguez, Isaque da Silva Almeida, João Alves Pacheco, Keth Rousbergue Maciel de Matos, Marcelo Kenji Shibuya, Maurício Capelas, Maurício Pereira da Silva, Mauro Villa D'alva, Milton Barreiro Junior, Ricardo Aparecido Rodrigues de Oliveira, Ricardo Formenton, Rodrigo Sislian, Rogério Daniel Dantas, Valdemir Alves Junior, Vitor Moreira da Silva e Wilson Carlos da Silva Junior.</p></details></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matérias não especificadas na fonte</td>
+                                <td>Não vinculado às disciplinas</td>
+                            </tr>
+                            <tr>
+                                <td>Corpo docente geral</td>
+                                <td>
+                                    <details class="lista-docentes">
+                                        <summary>Ver corpo docente</summary>
+                                        <p>Alexandre dos Santos Ribeiro, Antonio Angelo de Souza Tartaglia, Caio Cesar Jacob, Claudemir Claudino Alves, Delfim Pinto Carneiro Junior, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachett, Fábio Antunes, Gema Galgani Rodrigues Bezerra, Gisele Aparecida Alves Sanchez, Hamilton Piva Dominguez, Isaque da Silva Almeida, João Alves Pacheco, Keth Rousbergue Maciel de Matos, Marcelo Kenji Shibuya, Maurício Capelas, Maurício Pereira da Silva, Mauro Villa D'alva, Milton Barreiro Junior, Ricardo Aparecido Rodrigues de Oliveira, Ricardo Formenton, Rodrigo Sislian, Rogério Daniel Dantas, Valdemir Alves Junior, Vitor Moreira da Silva e Wilson Carlos da Silva Junior.</p>
+                                    </details>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- BACHARELADO EM ENGENHARIA DE COMPUTAÇÃO ABAIXO -->
             <section class="professores-curso" id="bacharelado-engenharia-computacao">
                 <h3 class="titulos">Bacharelado em Engenharia de Computação</h3>
                 <p><strong>Coordenação:</strong> Profª. Dra. Alexandra Aparecida de Souza</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Matérias não especificadas na fonte</td><td>Não vinculado às disciplinas</td></tr>
-                        <tr>
-                            <td>Corpo docente geral</td>
-                            <td><details class="lista-docentes"><summary>Ver corpo docente</summary><p>Alexandra Aparecida de Souza, Alexandre dos Santos Ribeiro, Antonio Angelo de Souza Tartaglia, Armando Handaya, Carlos Eduardo Molento de Moraes, Claudemir Claudino Alves, Cleber Silva de Oliveira, Cristiano Alves Pessoa, Delfim Pinto Carneiro Júnior, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachetti, Giovani Fonseca Ravagnani Disperati, Hamilton Piva Dominguez, João Alves Pacheco, Joel Dias Saade, Jordy Luiz Cerminaro Spacca, Keth Rousbergue Maciel de Matos, Leonardo Silvestre Neman, Lucineide Nunes Pimenta, Marcelo Squinca da Silva, Márcia Pereira, Maura Araújo Dias, Maurício Capelas, Osias Baptista de Souza Filho, Reginaldo do Prado, Renara Kariny Santos de Morais, Roberto Seidi Imafuku, Robson Ferreira Lopes, Rodrigo Campos Bortoletto, Rodrigo Sislian, Rogério Daniel Dantas, Sivanilza Teixeira Machado, Thiago Schumacher Barcelos e Wilson Carlos da Silva Júnior.</p></details></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matérias não especificadas na fonte</td>
+                                <td>Não vinculado às disciplinas</td>
+                            </tr>
+                            <tr>
+                                <td>Corpo docente geral</td>
+                                <td>
+                                    <details class="lista-docentes">
+                                        <summary>Ver corpo docente</summary>
+                                        <p>Alexandra Aparecida de Souza, Alexandre dos Santos Ribeiro, Antonio Angelo de Souza Tartaglia, Armando Handaya, Carlos Eduardo Molento de Moraes, Claudemir Claudino Alves, Cleber Silva de Oliveira, Cristiano Alves Pessoa, Delfim Pinto Carneiro Júnior, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachetti, Giovani Fonseca Ravagnani Disperati, Hamilton Piva Dominguez, João Alves Pacheco, Joel Dias Saade, Jordy Luiz Cerminaro Spacca, Keth Rousbergue Maciel de Matos, Leonardo Silvestre Neman, Lucineide Nunes Pimenta, Marcelo Squinca da Silva, Márcia Pereira, Maura Araújo Dias, Maurício Capelas, Osias Baptista de Souza Filho, Reginaldo do Prado, Renara Kariny Santos de Morais, Roberto Seidi Imafuku, Robson Ferreira Lopes, Rodrigo Campos Bortoletto, Rodrigo Sislian, Rogério Daniel Dantas, Sivanilza Teixeira Machado, Thiago Schumacher Barcelos e Wilson Carlos da Silva Júnior.</p>
+                                    </details>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- BACHARELADO EM ENGENHARIA DE CONTROLE E AUTOMAÇÃO ABAIXO -->
             <section class="professores-curso" id="bacharelado-engenharia-controle-automacao">
                 <h3 class="titulos">Bacharelado em Engenharia de Controle e Automação</h3>
                 <p><strong>Coordenação:</strong> Prof. Dr. Rodrigo Sislian</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Matérias não especificadas na fonte</td><td>Não vinculado às disciplinas</td></tr>
-                        <tr>
-                            <td>Corpo docente geral</td>
-                            <td><details class="lista-docentes"><summary>Ver corpo docente</summary><p>Alexandre dos Santos Ribeiro, André de Oliveira Guerrero, Armando Handaya, Caio Cesar Jacob Silva, Claudia Fonseca Roses, Delfim Pinto Carneiro Júnior, Denilson Mauri, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachetti, Fábio Antunes, Gema Galgani Rodrigues Bezerra, Gisele Aparecida Alves Sanchez, João Alves Pacheco, Keth Rousbergue Maciel de Matos, Leonardo Silvestre Neman, Maly Magalhães Freitas de Andrade, Marcelo Kenji Shibuya, Marcelo Squinca, Marcos Vinícius Alves de Oliveira, Mauricio Capelas, Mauro Villa d'Alva, Milton Barreiro Júnior, Rafael Magno Alves, Ricardo Aparecido R. Oliveira, Ricardo Formenton, Rita de Cássia Moreno Barbosa, Roberto Seidi Imafuku, Rodrigo Sislian, Rogério Daniel Dantas, Valdemir Alves Júnior, Vitor Moreira da Silva e Wilson Carlos Da Silva Junior.</p></details></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matérias não especificadas na fonte</td>
+                                <td>Não vinculado às disciplinas</td>
+                            </tr>
+                            <tr>
+                                <td>Corpo docente geral</td>
+                                <td>
+                                    <details class="lista-docentes">
+                                        <summary>Ver corpo docente</summary>
+                                        <p>Alexandre dos Santos Ribeiro, André de Oliveira Guerrero, Armando Handaya, Caio Cesar Jacob Silva, Claudia Fonseca Roses, Delfim Pinto Carneiro Júnior, Denilson Mauri, Dennis Lozano Toufen, Diego Azevedo Siviero, Elizabete Rubliauskas Giachetti, Fábio Antunes, Gema Galgani Rodrigues Bezerra, Gisele Aparecida Alves Sanchez, João Alves Pacheco, Keth Rousbergue Maciel de Matos, Leonardo Silvestre Neman, Maly Magalhães Freitas de Andrade, Marcelo Kenji Shibuya, Marcelo Squinca, Marcos Vinícius Alves de Oliveira, Mauricio Capelas, Mauro Villa d'Alva, Milton Barreiro Júnior, Rafael Magno Alves, Ricardo Aparecido R. Oliveira, Ricardo Formenton, Rita de Cássia Moreno Barbosa, Roberto Seidi Imafuku, Rodrigo Sislian, Rogério Daniel Dantas, Valdemir Alves Júnior, Vitor Moreira da Silva e Wilson Carlos Da Silva Junior.</p>
+                                    </details>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- PÓS-GRADUAÇÃO EM COMPUTAÇÃO APLICADA ABAIXO -->
             <section class="professores-curso" id="pos-computacao-aplicada">
                 <h3 class="titulos">Pós-graduação Lato Sensu em Computação Aplicada</h3>
                 <p><strong>Coordenação:</strong> Prof. Me. Robson Ferreira Lopes</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Metodologia da Pesquisa Científica e Tecnológica (C1MPC)</td><td>Não especificado</td></tr>
-                        <tr><td>Algoritmos e Programação (C1APO)</td><td>Não especificado</td></tr>
-                        <tr><td>Arquitetura, Organização e Redes de Computadores (C1AOC)</td><td>Não especificado</td></tr>
-                        <tr><td>Seminários em Computação Aplicada (C1SCA)</td><td>Não especificado</td></tr>
-                        <tr><td>Projeto Integrado 1 (C2PI2)</td><td>Não especificado</td></tr>
-                        <tr><td>Projeto Integrado 2 (C3PI2)</td><td>Não especificado</td></tr>
-                        <tr><td>Matemática (C2MES - Eixo Indústria)</td><td>Não especificado</td></tr>
-                        <tr><td>Estruturas de Dados e Análise de Algoritmos (C2EDA - Eixo Sistemas)</td><td>Não especificado</td></tr>
-                        <tr><td>Computação em Nuvem (C2CNU - Eixo Infraestrutura)</td><td>Não especificado</td></tr>
-                        <tr><td>19 opções eletivas (Conjuntos A e B, não detalhadas no texto)</td><td>Não especificado</td></tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Metodologia da Pesquisa Científica e Tecnológica (C1MPC)</td><td>Não especificado</td></tr>
+                            <tr><td>Algoritmos e Programação (C1APO)</td><td>Não especificado</td></tr>
+                            <tr><td>Arquitetura, Organização e Redes de Computadores (C1AOC)</td><td>Não especificado</td></tr>
+                            <tr><td>Seminários em Computação Aplicada (C1SCA)</td><td>Não especificado</td></tr>
+                            <tr><td>Projeto Integrado 1 (C2PI2)</td><td>Não especificado</td></tr>
+                            <tr><td>Projeto Integrado 2 (C3PI2)</td><td>Não especificado</td></tr>
+                            <tr><td>Matemática (C2MES - Eixo Indústria)</td><td>Não especificado</td></tr>
+                            <tr><td>Estruturas de Dados e Análise de Algoritmos (C2EDA - Eixo Sistemas)</td><td>Não especificado</td></tr>
+                            <tr><td>Computação em Nuvem (C2CNU - Eixo Infraestrutura)</td><td>Não especificado</td></tr>
+                            <tr><td>19 opções eletivas (Conjuntos A e B, não detalhadas no texto)</td><td>Não especificado</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
+            <!-- PÓS-GRADUAÇÃO EM TECNOLOGIAS APLICADAS À EDUCAÇÃO ABAIXO -->
             <section class="professores-curso" id="pos-tecnologias-aplicadas-educacao">
                 <h3 class="titulos">Pós-graduação Lato Sensu em Tecnologias Aplicadas à Educação</h3>
                 <p><strong>Coordenação:</strong> Prof. Dr. Carlos Otávio Schocair Mendes</p>
-                <table class="tabela">
-                    <thead><tr><th scope="col">Matéria</th><th scope="col">Professor</th></tr></thead>
-                    <tbody>
-                        <tr><td>Ferramentas de Suporte às Aulas (E1FSA - 1º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Fundamentos de Educação a Distância (E1EAD - 1º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Cultura Digital, Ética e Educação Midiática (E1MED - 1º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Docência na Escola Contemporânea (E1DEC - 1º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Inteligência Artificial Aplicada à Educação (E2IAE - 2º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Metodologia para Produção de Videoaulas (E2MPV - 2º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Elementos de Design Instrucional e Construção do Curso no AVA (E2DIC - 2º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Seminários de Tecnologias Aplicadas à Educação (E2STE - 2º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Educação Inclusiva e Tecnologias Assistivas (E3EIT - 3º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Gamificação na Educação (E3GNE - 3º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Oficina Educação Básica (E3OEB - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Oficina Informática e Programação (E3OIP - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
-                        <tr><td>Oficina Robótica (E3ORB - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
-                    </tbody>
-                </table>
+                <div class="tabela-responsiva">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Matéria</th>
+                                <th scope="col">Professor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Ferramentas de Suporte às Aulas (E1FSA - 1º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Fundamentos de Educação a Distância (E1EAD - 1º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Cultura Digital, Ética e Educação Midiática (E1MED - 1º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Docência na Escola Contemporânea (E1DEC - 1º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Inteligência Artificial Aplicada à Educação (E2IAE - 2º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Metodologia para Produção de Videoaulas (E2MPV - 2º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Elementos de Design Instrucional e Construção do Curso no AVA (E2DIC - 2º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Seminários de Tecnologias Aplicadas à Educação (E2STE - 2º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Educação Inclusiva e Tecnologias Assistivas (E3EIT - 3º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Gamificação na Educação (E3GNE - 3º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Oficina Educação Básica (E3OEB - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Oficina Informática e Programação (E3OIP - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
+                            <tr><td>Oficina Robótica (E3ORB - Eletiva 3º Semestre)</td><td>Não especificado</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
         </section>
     </main>
+
+    <!-- RODAPÉ ABAIXO -->
     <footer class="site-footer">
         <div class="rodape-conteudo">
             <div class="rodape-marca">
@@ -243,6 +420,8 @@
             <p>Desenvolvido por Matheus Souza Galvão · Engenharia de Computação</p>
         </div>
     </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO ABAIXO -->
     <a class="voltar-topo" href="#topo" aria-label="Voltar para o topo">
         <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 19V5"></path>
@@ -251,4 +430,5 @@
         <span>Voltar para cima</span>
     </a>
 </body>
+
 </html>
