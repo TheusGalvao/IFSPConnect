@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IFSP Connect</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 
@@ -25,24 +26,25 @@
                 <li><strong><a href="index.html">Home</a></strong></li>
                 <li><strong><a href="paginas/cursos.html">Cursos</a></strong></li>
                 <li><strong><a href="paginas/eventos.html">Eventos</a></strong></li>
-                <li><strong><a href="paginas/professores.html">Professores</a></strong></li>
-                <li><strong><a href="paginas/projeto.html">Projeto Integrador</a></strong></li>
+                <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
                 <li><strong><a href="paginas/contato.html">Contato</a></strong></li>
-                <li><strong><a href="paginas/multimidia.html">Multimídia</a></strong></li>
-                <li><strong><a href="paginas/cadastro.html">Cadastro</a></strong></li>
             </ul>
         </div>
     </nav>
     </header>
 
+    <section class="hero-section" aria-label="Boas-vindas ao IFSP Connect">
+        <img src="imagens/hero.png" alt="Banner de boas-vindas ao IFSP Connect, com estudantes trabalhando juntos em um notebook.">
+    </section>
+
     <section class="noticias" aria-labelledby="titulo-noticias">
         <h2 id="titulo-noticias" class="titulos">Últimas notícias</h2>
         <div class="noticias-grid">
             <article class="cartao-noticia">
-                <span class="categoria">Comunidade acadêmica</span>
-                <h3>IFSP Connect reúne informações do campus</h3>
-                <p>Encontre cursos, eventos e conteúdos importantes para a comunidade acadêmica em um só lugar.</p>
-                <a href="paginas/projeto.html">Saiba mais</a>
+                <span class="categoria">Novo projeto feito por alunos</span>
+                <h3>O grupo ADG criou uma apresentação incrível em um novo site</h3>
+                <p>O projeto mistura tecnologia e criatividade para criar uma experiência única utilizando de componentes eletrônicos.</p>
+                <a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Saiba mais</a>
             </article>
             <article class="cartao-noticia">
                 <span class="categoria">Eventos</span>
@@ -126,19 +128,37 @@
         </section>
     </main>
 
-    <footer>
-        <h2 class="titulos">Projeto de Desenvolvimento Front-End</h2>
+    <footer class="site-footer">
+        <div class="rodape-conteudo">
+            <div class="rodape-marca">
+                <h2>IFSP Connect</h2>
+                <p>Informação e conexão para a comunidade acadêmica.</p>
+            </div>
+            <div class="rodape-projeto">
+                <h3>Projeto de Desenvolvimento Front-End</h3>
                 <p><strong>Aluno:</strong> Matheus Souza Galvão</p>
                 <p><strong>Curso:</strong> Engenharia de Computação</p>
-                <p>
-                    <strong>Objetivo do sistema:</strong> <br> Criar um portal acadêmico para reunir informações importantes para estudantes, professores e visitantes.
-                </p>
-        <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
-        <p>Desenvolvido por Matheus Souza Galvão.</p>
+                <p><strong>Objetivo:</strong> Criar um portal acadêmico para reunir informações importantes para estudantes, professores e visitantes.</p>
+            </div>
+            <nav class="rodape-links" aria-label="Navegação do rodapé">
+                <a href="index.html">Início</a>
+                <a href="paginas/cursos.html">Cursos</a>
+                <a href="paginas/eventos.html">Eventos</a>
+                <a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto</a>
+                <a href="paginas/contato.html">Contato</a>
+            </nav>
+        </div>
+        <div class="rodape-base">
+            <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
+            <p>Desenvolvido por Matheus Souza Galvão · Engenharia de Computação</p>
+        </div>
     </footer>
-    <a class="voltar-topo" href="#topo">
-        <img src="icones/up-arrow.png" alt="Ícone de seta para cima" width="30">
-        <h1>Voltar para cima</h1>
+    <a class="voltar-topo" href="#topo" aria-label="Voltar para o topo">
+        <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+        </svg>
+        <span>Voltar para cima</span>
     </a>
 </body>
 

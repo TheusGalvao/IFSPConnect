@@ -4,21 +4,322 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IFSP Connect - Contato</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
     <link rel="stylesheet" href="../css/estilo.css">
 </head>
-<body>
+<body id="topo">
     <header>
         <div class="logo">
             <a href="https://gru.ifsp.edu.br/" target="_blank"><img src="../imagens/logo.png" alt="Logo do IFSP Connect" width="150"></a>
-            <div class="logo-texto"><h1>IFSP CONNECT</h1><p>Informação e conexão para a comunidade acadêmica.</p></div>
+            <div class="logo-texto"><h1 id="titulos">IFSP CONNECT</h1><p>Informação e conexão para a comunidade acadêmica.</p></div>
         </div>
-        <nav aria-label="Menu principal" class="menu"><ul>
-            <li><a href="../index.html">Home</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="professores.html">Professores</a></li><li><a href="projeto.html">Projeto Integrador</a></li><li><a href="contato.html">Contato</a></li><li><a href="multimidia.html">Multimídia</a></li><li><a href="cadastro.html">Cadastro</a></li>
-        </ul></nav>
+        <nav aria-label="Menu principal" class="menu">
+            <div>
+                <ul>
+                    <li><strong><a href="../index.html">Home</a></strong></li>
+                    <li><strong><a href="cursos.html">Cursos</a></strong></li>
+                    <li><strong><a href="eventos.html">Eventos</a></strong></li>
+                    <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
+                    <li><strong><a href="contato.html">Contato</a></strong></li>
+                </ul>
+            </div>
+        </nav>
     </header>
-    <main class="pagina-interna"><section class="conteudo-pagina">
-        <h2 class="titulos">Contato</h2>
-    </section></main>
-    <footer><p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p></footer>
+    <main class="pagina-interna pagina-contatos">
+        <section class="conteudo-pagina contato-intro">
+            <figure class="organograma">
+                <img src="../imagens/figura_organograma_-_IFSP_GRU.png" alt="Organograma dos setores do Campus Guarulhos do IFSP">
+                <figcaption>Organograma dos setores do Campus Guarulhos</figcaption>
+            </figure>
+            <h2 class="titulos">Contato</h2>
+            <p>Selecione o setor ou a coordenadoria desejada para ver as informações, ou acesse <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=204212265" target="_blank" rel="noopener noreferrer">aqui</a>.</p>
+            <p>As informações disponibilizadas são de responsabilidade de cada setor.</p>
+            <nav class="indice-contatos" aria-label="Setores e coordenadorias">
+                <a href="#drg">DRG</a>
+                <a href="#daa">DAA</a>
+                <a href="#dae">DAE</a>
+                <a href="#fcc">FCC</a>
+                <a href="#cpi">CPI</a>
+                <a href="#cdi">CDI</a>
+                <a href="#cbi">CBI</a>
+                <a href="#ccf">CCF</a>
+                <a href="#clt">CLT</a>
+                <a href="#cae">CAE</a>
+                <a href="#cap">CAP</a>
+                <a href="#cex">CEX</a>
+                <a href="#cgp">CGP</a>
+                <a href="#cra">CRA</a>
+                <a href="#csp">CSP</a>
+                <a href="#cti">CTI</a>
+                <a href="#cpg">CPG</a>
+            </nav>
+        </section>
+
+        <div class="contatos-grid">
+            <section class="contato-setor" id="drg">
+                <h3 class="titulos">DRG — Diretoria Geral</h3>
+                <p><strong>Diretor Geral do Campus Guarulhos:</strong> Prof. Diego Azevedo Siviero</p>
+                <p><strong>E-mail:</strong> <a href="mailto:dggru@ifsp.edu.br">dggru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044267">(11) 2304-4267</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=303201687" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <p><strong>Coordenadorias:</strong> <a href="#cex">CEX — Coordenadoria de Extensão</a> e <a href="#cti">CTI — Coordenadoria de Tecnologia da Informação</a>.</p>
+                <p><strong>Diretorias Adjuntas:</strong> <a href="#daa">DAA — Diretoria Adjunta de Administração</a> e <a href="#dae">DAE — Diretoria Adjunta Educacional</a>.</p>
+            </section>
+
+            <section class="contato-setor" id="daa">
+                <h3 class="titulos">DAA — Diretoria Adjunta de Administração</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:daa.gru@ifsp.edu.br">daa.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044266">(11) 2304-4266</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=1846464262" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Danila Gomes Freitas — Assistente em Administração — Diretora</li>
+                    <li>Mara Lucia Costa Mariano — Administradora — Conformidade de Gestão</li>
+                </ul>
+                <h4>Coordenadorias</h4>
+                <ul class="lista-contato">
+                    <li><a href="#cap">CAP — Coordenadoria de Almoxarifado, Patrimônio e Manutenção</a></li>
+                    <li><a href="#ccf">CCF — Coordenadoria de Contabilidade e Finanças</a></li>
+                    <li><a href="#cgp">CGP — Coordenadoria de Gestão de Pessoas</a></li>
+                    <li><a href="#cpg">CPG — Conformidade de Gestão</a></li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="dae">
+                <h3 class="titulos">DAE — Diretoria Adjunta Educacional</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:dae.gru@ifsp.edu.br">dae.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044265">(11) 2304-4265</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=204212265" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <p><strong>Integrante:</strong> Prof. Alexandre dos Santos Ribeiro — Diretor</p>
+                <h4>Coordenadorias</h4>
+                <ul class="lista-contato">
+                    <li><a href="#cra">CRA — Coordenadoria de Registros Acadêmicos</a></li>
+                    <li><a href="#cae">CAE — Coordenadoria de Apoio ao Ensino</a></li>
+                    <li><a href="#csp">CSP — Coordenadoria Sociopedagógica</a></li>
+                    <li><a href="#cbi">CBI — Coordenadoria de Biblioteca</a></li>
+                    <li><a href="#fcc">FCC — Coordenadoria de Cursos</a></li>
+                </ul>
+            </section>
+
+            <section class="contato-setor contato-setor-cursos" id="fcc">
+                <h3 class="titulos">FCC — Coordenadoria de Cursos</h3>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=256771782" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Cursos técnicos concomitantes/subsequentes ao Ensino Médio</h4>
+                <ul class="lista-contato">
+                    <li><strong>Automação Industrial:</strong> Prof. Caio Cesar Jacob Silva — <a href="mailto:coord.tau@ifsp.edu.br">coord.tau@ifsp.edu.br</a></li>
+                    <li><strong>Desenvolvimento de Sistemas:</strong> Prof. Cleber Silva de Oliveira — <a href="mailto:coord_dsis_gru@ifsp.edu.br">coord_dsis_gru@ifsp.edu.br</a></li>
+                    <li><strong>Sistemas de Energia Renovável:</strong> Prof. Carlos Otavio Schocair Mendes, Coordenador — <a href="mailto:coord_ser_gru@ifsp.edu.br">coord_ser_gru@ifsp.edu.br</a></li>
+                </ul>
+                <p><strong>Equipe de Sistemas de Energia Renovável:</strong> Andreia Moura Casagrande — Técnica de Tecnologia da Informação; Paulo Cesar Guardiola — Técnico de Laboratório de Mecânica; William Eiti Maeda Uaquida — Técnico de Laboratório de Eletrônica.</p>
+                <h4>Cursos técnicos integrados ao Ensino Médio</h4>
+                <ul class="lista-contato">
+                    <li><strong>Informática:</strong> Prof. Rafael Magno Alves — <a href="mailto:coordenacao_informatica.gru@ifsp.edu.br">coordenacao_informatica.gru@ifsp.edu.br</a></li>
+                    <li><strong>Mecatrônica:</strong> Prof. Leonardo Silvestre Neman — <a href="mailto:meca.gru@ifsp.edu.br">meca.gru@ifsp.edu.br</a></li>
+                </ul>
+                <h4>Cursos superiores</h4>
+                <ul class="lista-contato">
+                    <li><strong>Análise e Desenvolvimento de Sistemas:</strong> Prof. Joel Dias Saade — <a href="mailto:coordenacao_ads.gru@ifsp.edu.br">coordenacao_ads.gru@ifsp.edu.br</a></li>
+                    <li><strong>Automação Industrial:</strong> Prof. Valdemir Alves Junior — <a href="mailto:saugru@ifsp.edu.br">saugru@ifsp.edu.br</a></li>
+                    <li><strong>Engenharia de Computação:</strong> Profª. Alexandra Aparecida de Souza — <a href="mailto:coord.eco@ifsp.edu.br">coord.eco@ifsp.edu.br</a></li>
+                    <li><strong>Engenharia de Controle e Automação:</strong> Prof. Rodrigo Sislian — <a href="mailto:coord.eca@ifsp.edu.br">coord.eca@ifsp.edu.br</a></li>
+                    <li><strong>Matemática:</strong> Profª Ana Paula Ximenes Flores — <a href="mailto:coord.mat@ifsp.edu.br">coord.mat@ifsp.edu.br</a></li>
+                </ul>
+                <h4>Pós-Graduação Lato Sensu</h4>
+                <ul class="lista-contato">
+                    <li><strong>Computação Aplicada:</strong> Prof. Robson Ferreira Lopes — <a href="mailto:pgca.gru@ifsp.edu.br">pgca.gru@ifsp.edu.br</a></li>
+                    <li><strong>Tecnologias Aplicadas à Educação:</strong> Prof. Carlos Otavio Schocair Mendes — <a href="mailto:pgtae.gru@ifsp.edu.br">pgtae.gru@ifsp.edu.br</a></li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cpi">
+                <h3 class="titulos">CPI — Coordenadoria de Pesquisa, Inovação e Pós-Graduação</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cpi.gru@ifsp.edu.br">cpi.gru@ifsp.edu.br</a></p>
+                <p><strong>Outro endereço informado:</strong> <a href="mailto:tsbarcelos@ifsp.edu.br">tsbarcelos@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044258">(11) 2304-4258</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=803399330" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <p><strong>Integrante:</strong> Prof. João Alves Pacheco — Coordenador</p>
+            </section>
+
+            <section class="contato-setor" id="cdi">
+                <h3 class="titulos">CDI — Coordenadoria de Apoio à Direção</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cdi.gru@ifsp.edu.br">cdi.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044257">(11) 2304-4257</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=886900366" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <p><strong>Integrante:</strong> Valdir Marques de Souza — Auxiliar em Administração — Coordenador</p>
+            </section>
+
+            <section class="contato-setor" id="cbi">
+                <h3 class="titulos">CBI — Coordenadoria de Biblioteca</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cbi.gru@ifsp.edu.br">cbi.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044254">(11) 2304-4254</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=851566512" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Lucia Miyuki Higa — Bibliotecária Documentalista — Coordenadora</li>
+                    <li>Leandro Cabral da Silva — Tecnólogo em Gestão Pública</li>
+                    <li>Márcio Ferreira Cardoso — Auxiliar de Biblioteca</li>
+                    <li>Rafael de Souza Ramalhaes Feitosa — Bibliotecário Documentalista</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="ccf">
+                <h3 class="titulos">CCF — Coordenadoria de Contabilidade e Finanças</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:ccf.gru@ifsp.edu.br">ccf.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044263">(11) 2304-4263</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=27480994" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <p><strong>Integrante:</strong> Thaís Helena Vieira Lobo — Contadora — Coordenadora</p>
+            </section>
+
+            <section class="contato-setor" id="clt">
+                <h3 class="titulos">CLT — Coordenadoria de Licitações e Contratos</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:clt.gru@ifsp.edu.br">clt.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044262">(11) 2304-4262</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=725334625" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Eduardo Dantas Leite — Assistente de Aluno — Coordenador</li>
+                    <li>Yuri Fujishima — Assistente em Administração</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cae">
+                <h3 class="titulos">CAE — Coordenadoria de Apoio ao Ensino</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cae.gru@ifsp.edu.br">cae.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044252">(11) 2304-4252</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=50207794" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Rafael Guidoni — Assistente de Aluno — Coordenador</li>
+                    <li>Alexandre Takayama — Técnico em Assuntos Educacionais</li>
+                    <li>Alexandre Pereira de Freitas — Assistente de Aluno</li>
+                    <li>Mateus Gomes Pereira — Assistente de Aluno</li>
+                    <li>Roseane Peres Cardoso — Técnica em Assuntos Educacionais (em licença)</li>
+                    <li>Tadeu Silva Santos — Assistente de Aluno</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cap">
+                <h3 class="titulos">CAP — Coordenadoria de Almoxarifado, Patrimônio e Manutenção</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cap.gru@ifsp.edu.br">cap.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044264">(11) 2304-4264</a></p>
+                <p><strong>Recebimento de materiais:</strong> segunda a sexta-feira, das 9h às 16h.</p>
+                <p><strong>Atendimento para outros assuntos:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit?gid=2146890396#gid=2146890396" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Paulo Vinicius Guimaraes Silva — Assistente em Administração — Coordenador</li>
+                    <li>Gislene Cassia Cardoso — Técnica em Contabilidade</li>
+                    <li>Nadija Araujo da Mota — Técnica de Laboratório</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cex">
+                <h3 class="titulos">CEX — Coordenadoria de Extensão</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cex.gru@ifsp.edu.br">cex.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044259">(11) 2304-4259</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit?gid=1438941460#gid=1438941460" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Prof. Robson Ferreira Lopes — Coordenador</li>
+                    <li>Adriana Fiorito Lorenzetto Ribeiro — Assistente de Aluno</li>
+                    <li>Eduardo da Silva Pascoal — Assistente em Administração</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cgp">
+                <h3 class="titulos">CGP — Coordenadoria de Gestão de Pessoas</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cgpgru@ifsp.edu.br">cgpgru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044261">(11) 2304-4261</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=1268370464" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>André Viana Antunes Amaral — Assistente em Administração — Coordenador</li>
+                    <li>Luana de Almeida Nascimento — Arquivista</li>
+                    <li>Silvia Maria de Oliveira — Auxiliar em Administração</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cra">
+                <h3 class="titulos">CRA — Coordenadoria de Registros Acadêmicos</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:cragru@ifsp.edu.br">cragru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044251">(11) 2304-4251</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=1275856509" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Sérgio Andrade Silva Leal — Técnico em Audiovisual — Coordenador</li>
+                    <li>Andréa Takayama — Secretária Executiva (em licença)</li>
+                    <li>Cibele Aparecida Cardoso Mendonça — Assistente em Administração</li>
+                    <li>Rogeli de Morais Oliveira — Assistente em Administração</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="csp">
+                <h3 class="titulos">CSP — Coordenadoria Sociopedagógica</h3>
+                <p><strong>E-mail:</strong> <a href="mailto:csp.gru@ifsp.edu.br">csp.gru@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044255">(11) 2304-4255</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=144356946" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Raphael Rodrigues Saito Lage — Técnico em Assuntos Educacionais — Coordenador</li>
+                    <li>Andréa Souza Eduardo — Pedagoga</li>
+                    <li>Elizabeth Alves Pereira — Psicóloga (em licença)</li>
+                    <li>Natalie Archas Bezerra Torini — Pedagoga — Coordenadora</li>
+                    <li>Ricardo Augusto Martins — Assistente em Administração</li>
+                    <li>Susannah Aparecida de Souza Fernandes — Assistente Social</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cti">
+                <h3 class="titulos">CTI — Coordenadoria de Tecnologia da Informação</h3>
+                <p><strong>Solicitações e prazos:</strong> <a href="mailto:suporteguarulhos@ifsp.edu.br">suporteguarulhos@ifsp.edu.br</a> — <a href="http://ifspgru.edu.br/prazoscti" target="_blank" rel="noopener noreferrer">prazos e procedimentos</a>.</p>
+                <p><strong>E-mail para contato:</strong> <a href="mailto:ctiguarulhos@ifsp.edu.br">ctiguarulhos@ifsp.edu.br</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+551123044260">(11) 2304-4260</a></p>
+                <p><strong>Horário de atendimento:</strong> <a href="https://docs.google.com/spreadsheets/d/1F836KxnE98qQfDrEa09ZeEKAdogHbQ8V/edit#gid=531765031" target="_blank" rel="noopener noreferrer">consulte aqui</a>.</p>
+                <h4>Integrantes</h4>
+                <ul class="lista-contato">
+                    <li>Pedro Fonseca Ravagnani Disperati — Técnico de Laboratório de Informática — Coordenador</li>
+                    <li>Douglas Andrade de Paula — Técnico de Laboratório de Informática (em licença)</li>
+                    <li>Leandro Molitor Sanson — Técnico de Tecnologia da Informação</li>
+                </ul>
+            </section>
+
+            <section class="contato-setor" id="cpg">
+                <h3 class="titulos">CPG — Conformidade de Gestão</h3>
+                <p>Vinculada à Diretoria Adjunta de Administração.</p>
+                <p><strong>Integrante:</strong> Mara Lucia Costa Mariano — Administradora — Conformidade de Gestão</p>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="rodape-conteudo">
+            <div class="rodape-marca">
+                <h2>IFSP Connect</h2>
+                <p>Informação e conexão para a comunidade acadêmica.</p>
+            </div>
+            <div class="rodape-projeto">
+                <h3>Projeto de Desenvolvimento Front-End</h3>
+                <p><strong>Aluno:</strong> Matheus Souza Galvão</p>
+                <p><strong>Curso:</strong> Engenharia de Computação</p>
+                <p><strong>Objetivo:</strong> Criar um portal acadêmico para reunir informações importantes para estudantes, professores e visitantes.</p>
+            </div>
+            <nav class="rodape-links" aria-label="Navegação do rodapé">
+                <a href="../index.html">Início</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+        <div class="rodape-base">
+            <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
+            <p>Desenvolvido por Matheus Souza Galvão · Engenharia de Computação</p>
+        </div>
+    </footer>
+    <a class="voltar-topo" href="#topo" aria-label="Voltar para o topo">
+        <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+        </svg>
+        <span>Voltar para cima</span>
+    </a>
 </body>
 </html>

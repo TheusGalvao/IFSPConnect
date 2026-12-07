@@ -5,74 +5,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IFSP Connect - Cursos</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
     <link rel="stylesheet" href="../css/estilo.css">
 </head>
 
-<body>
+<body id="topo">
     <header>
         <div class="logo">
             <a href="https://gru.ifsp.edu.br/" target="_blank">
                 <img src="../imagens/logo.png" alt="Logo do IFSP Connect" width="150">
             </a>
             <div class="logo-texto">
-                <h1>IFSP CONNECT</h1>
+                <h1 id="titulos">IFSP CONNECT</h1>
                 <p>Informação e conexão para a comunidade acadêmica.</p>
             </div>
         </div>
         <nav aria-label="Menu principal" class="menu">
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="cursos.html">Cursos</a></li>
-            <li><a href="eventos.html">Eventos</a></li>
-            <li><a href="professores.html">Professores</a></li>
-            <li><a href="projeto.html">Projeto Integrador</a></li>
-            <li><a href="contato.html">Contato</a></li>
-            <li><a href="cadastro.html">Cadastro</a></li>
-        </ul>
+            <div>
+                <ul>
+                    <li><strong><a href="../index.html">Home</a></strong></li>
+                    <li><strong><a href="cursos.html">Cursos</a></strong></li>
+                    <li><strong><a href="eventos.html">Eventos</a></strong></li>
+                    <li><strong><a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto Integrador</a></strong></li>
+                    <li><strong><a href="contato.html">Contato</a></strong></li>
+                </ul>
+            </div>
         </nav>
     </header>
 
     <main class="pagina-interna">
     <h2 class="titulos">Conheça os Nossos Cursos</h2>
-    <table class="tabela">
+    <table class="tabela tabela-com-link">
         <tr>
-            <th colspan="4">CURSOS TÉCNICOS</th>
+            <th colspan="5">CURSOS TÉCNICOS</th>
         </tr>
         <tr>
             <th>Cursos </th>
             <th>Modalidade</th>
             <th>Carga Horária</th>
             <th>Turno</th>
+            <th>Professores</th>
         </tr>
         <tr>
             <td>Técnico em Automação Industrial</td>
             <td>Técnico de Nível Médio</td>
             <td>Três semestres</td>
             <td>Noturno</td>
+            <td><a class="botao-link" href="professores.html#tecnico-automacao-industrial" aria-label="Acessar professores de Técnico em Automação Industrial" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Técnico em Desenvolvimento de Sistemas</td>
             <td>Técnico de Nível Médio</td>
             <td>1200 horas / Dois semestres</td>
             <td>Vespertino</td>
+            <td><a class="botao-link" href="professores.html#tecnico-desenvolvimento-sistemas" aria-label="Acessar professores de Técnico em Desenvolvimento de Sistemas" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Técnico em Sistemas de Energia Renovável</td>
             <td>Técnico de Nível Médio</td>
             <td>Três semestres</td>
             <td>Vespertino</td>
+            <td><a class="botao-link" href="professores.html#tecnico-sistemas-energia-renovavel" aria-label="Acessar professores de Técnico em Sistemas de Energia Renovável" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Engenharia</td>
             <td>Graduação</td>
             <td>2400 horas</td>
             <td>Integral</td>
+            <td><a class="botao-link" href="professores.html#engenharia" aria-label="Acessar professores de Engenharia" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Engenharia</td>
             <td>Graduação</td>
             <td>2400 horas</td>
             <td>Integral</td>
+            <td><a class="botao-link" href="professores.html#engenharia" aria-label="Acessar professores de Engenharia" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
 
     </table>
@@ -81,27 +98,34 @@
     <hr>
     <br>
 
-    <table class="tabela">
+    <table class="tabela tabela-com-link">
         <tr>
-            <th colspan="4">CURSOS TÉCNICOS INTEGRADO AO ENSINO MÉDIO</th>
+            <th colspan="5">CURSOS TÉCNICOS INTEGRADO AO ENSINO MÉDIO</th>
         </tr>
         <tr>
             <th>Cursos</th>
             <th>Modalidade</th>
             <th>Carga Horária</th>
             <th>Turno</th>
+            <th>Professores</th>
         </tr>
         <tr>
             <td>Técnico em Mecatrônica</td>
             <td>Integrado ao Ensino Médio</td>
             <td>Ao longo do ensino médio</td>
             <td>Paralelo às aulas do ensino médio</td>
+            <td><a class="botao-link" href="professores.html#tecnico-mecatronica" aria-label="Acessar professores de Técnico em Mecatrônica" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Técnico em Informática</td>
             <td>Integrado ao Ensino Médio</td>
             <td>1200 horas / Dois semestres</td>
             <td>Paralelo às aulas do ensino médio</td>
+            <td><a class="botao-link" href="professores.html#tecnico-informatica" aria-label="Acessar professores de Técnico em Informática" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
     </table>
 
@@ -109,45 +133,61 @@
     <hr>
     <br>
 
-    <table class="tabela">
+    <table class="tabela tabela-com-link">
         <tr>
-            <th colspan="4">CURSOS SUPERIORES</th>
+            <th colspan="5">CURSOS SUPERIORES</th>
         </tr>
         <tr>
             <th>Cursos</th>
             <th>Modalidade</th>
             <th>Carga Horária</th>
             <th>Turno</th>
+            <th>Professores</th>
         </tr>
         <tr>
             <td>Licenciatura em Matemática</td>
             <td>Presencial</td>
             <td>3.360 horas</td>
             <td>Matutino/Noturno</td>
+            <td><a class="botao-link" href="professores.html#licenciatura-matematica" aria-label="Acessar professores de Licenciatura em Matemática" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Tecnologia em Análise e Desenvolvimento de Sistemas</td>
             <td>Presencial com carga horária a distância</td>
             <td>2.040 horas</td>
             <td>Noturno</td>
+            <td><a class="botao-link" href="professores.html#tecnologia-analise-desenvolvimento-sistemas" aria-label="Acessar professores de Tecnologia em Análise e Desenvolvimento de Sistemas" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Tecnologia em Automação Industrial (em processo de extinção)</td>
             <td>Presencial</td>
             <td>7 semestres</td>
             <td>Consultar</td>
+            <td><a class="botao-link" href="professores.html#tecnologia-automacao-industrial" aria-label="Acessar professores de Tecnologia em Automação Industrial" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Bacharelado em Engenharia de Computação</td>
             <td>Presencial</td>
             <td>3.320 horas</td>
             <td>Integral</td>
+            <td><a class="botao-link" href="professores.html#bacharelado-engenharia-computacao" aria-label="Acessar professores de Bacharelado em Engenharia de Computação" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Bacharelado em Engenharia de Controle e Automação</td>
             <td>Presencial</td>
             <td>3.380 horas</td>
             <td>Integral</td>
+            <td><a class="botao-link" href="professores.html#bacharelado-engenharia-controle-automacao" aria-label="Acessar professores de Bacharelado em Engenharia de Controle e Automação" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
     </table>
 
@@ -155,36 +195,71 @@
     <hr>
     <br>
 
-     <table class="tabela">
+     <table class="tabela tabela-com-link">
         <tr>
-            <th colspan="4">CURSOS PÓS-GRADUAÇÃO</th>
+            <th colspan="5">CURSOS PÓS-GRADUAÇÃO</th>
         </tr>
         <tr>
             <th>Cursos</th>
             <th>Modalidade</th>
             <th>Carga Horária</th>
             <th>Turno</th>
+            <th>Professores</th>
         </tr>
         <tr>
             <td>Pós-graduação Lato Sensu em Computação Aplicada</td>
             <td>EAD</td>
             <td>484 horas</td>
             <td>Encontros presenciais de segunda a sexta-feira no período noturno ou aos sábados pela manhã</td>
+            <td><a class="botao-link" href="professores.html#pos-computacao-aplicada" aria-label="Acessar professores de Pós-graduação em Computação Aplicada" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
         <tr>
             <td>Pós-graduação Lato Sensu em Tecnologias Aplicadas à Educação</td>
             <td>EAD</td>
             <td>360 horas</td>
             <td>Encontros presenciais de segunda a sexta-feira no período noturno ou aos sábados pela manhã</td>
+            <td><a class="botao-link" href="professores.html#pos-tecnologias-aplicadas-educacao" aria-label="Acessar professores de Pós-graduação em Tecnologias Aplicadas à Educação" title="Ver matérias e professores">
+                <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"></path><path d="M10 14 21 3"></path><path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path></svg>
+            </a></td>
         </tr>
     </table>
 
     </main>
 
-    <footer>
-        <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
-        <p>Desenvolvido por Matheus Souza Galvão.</p>
+    <footer class="site-footer">
+        <div class="rodape-conteudo">
+            <div class="rodape-marca">
+                <h2>IFSP Connect</h2>
+                <p>Informação e conexão para a comunidade acadêmica.</p>
+            </div>
+            <div class="rodape-projeto">
+                <h3>Projeto de Desenvolvimento Front-End</h3>
+                <p><strong>Aluno:</strong> Matheus Souza Galvão</p>
+                <p><strong>Curso:</strong> Engenharia de Computação</p>
+                <p><strong>Objetivo:</strong> Criar um portal acadêmico para reunir informações importantes para estudantes, professores e visitantes.</p>
+            </div>
+            <nav class="rodape-links" aria-label="Navegação do rodapé">
+                <a href="../index.html">Início</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="https://theusgalvao.github.io/ProjetoIntegrador-ADG/" target="_blank" rel="noopener noreferrer">Projeto</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+        <div class="rodape-base">
+            <p>&copy; IFSP Connect — Projeto de Desenvolvimento Front-End.</p>
+            <p>Desenvolvido por Matheus Souza Galvão · Engenharia de Computação</p>
+        </div>
     </footer>
+    <a class="voltar-topo" href="#topo" aria-label="Voltar para o topo">
+        <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+        </svg>
+        <span>Voltar para cima</span>
+    </a>
 </body>
 
 </html>
